@@ -1,15 +1,15 @@
 # Whitelists
-##ores:
+## ores:
 whitelist off all blocks the turtle should vein-mine and keep after mining.  
-##compactable:
+## compactable:
 whitelist of all items the turtle should craft to blocks.  
-##must\_keep:
+## must\_keep:
 whitelist of items the turtle should not trow away.  
-##only\_vein\_mining:
+## only\_vein\_mining:
 whitelist of blocks the turtle should mine if 'only\_vein\_mining' option is enabled (replaces 'ores' whitelist)  
-##area\_filler:
+## area\_filler:
 whitelist of blocks the turtle should keep a limited amount of for blocking of lava and water (only if 'replace\_lava' option is enabled)  
-##replace\_lava:
+## replace\_lava:
 whitelist of fluids the turtle should block off (only if 'replace\_lava' option is enabled)  
 # Storage
 ## enabled:
