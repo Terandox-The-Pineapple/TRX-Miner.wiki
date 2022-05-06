@@ -1,4 +1,8 @@
 # 1. Whitelists
+* Normal entys like `minecraft:stone` are meaning the block/item id.
+* Entrys starting with `#` are meaning tags.
+* Entrys starting with `!` are meaning fluid source blocks.
+* Entrys starting witn `+` are meaning other whitelists.
 ## ores:
 whitelist off all blocks the turtle should vein-mine and keep after mining.  
 ## compactable:
