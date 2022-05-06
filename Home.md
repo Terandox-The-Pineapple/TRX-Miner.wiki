@@ -1,4 +1,4 @@
-Welcome to the TRX-Miner wiki!
+**Welcome to the TRX-Miner wiki!**
 ------------------------------------------------------------
 Here you can get Information about the usage of my script.
 
