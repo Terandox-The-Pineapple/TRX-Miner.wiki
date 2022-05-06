@@ -6,7 +6,7 @@ If you miss something here, feel free to write a suggestion.
 -------------------------------------------------------------
 Setup
 -------------------------------------------------------------
-To use this script u will need:
+To use this script you will need:
 * 1 turtle _(miner and crafter)_
 * 2 chests or barrels
 * 3 stacks torches
