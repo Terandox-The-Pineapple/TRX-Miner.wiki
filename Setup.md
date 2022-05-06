@@ -5,6 +5,16 @@
 * 3 stacks coal or charcoal
 * 1 Container of choice _(Can be modded and should be as big as possible)_
 
+# How to get the script
+1. Open your turtles console
+2. Run: `pastebin get aE7KFWJc TRX-Loader`
+3. Run: `TRX-Loader`
+4. Select 'Mining-System' and then 'Turtle'
+5. After it finished the TRX-Miner-Interface should open.
+6. Close it with 'Q'
+7. Run `delete TRX-Loader`
+8. TRX-Miner is now installed, you can open its interface by running `TRX-Miner`
+
 # To use the script:
 1. Place the turtle against a wall _(Facing the direction it should dig)_
 2. Place the container of choice behind the turtle
