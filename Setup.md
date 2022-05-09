@@ -7,7 +7,7 @@
 
 # How to get the script
 1. Open your turtles console
-2. Run: `pastebin get aE7KFWJc TRX-Loader`
+2. Run: `wget https://raw.githubusercontent.com/Terandox-The-Pineapple/TRX-Loader/main/TRX-Loader.lua TRX-Loader`
 3. Run: `TRX-Loader`
 4. Select 'Mining-System' and then 'Turtle'
 5. After it finished the TRX-Miner-Interface should open.
